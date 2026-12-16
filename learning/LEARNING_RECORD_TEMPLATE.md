@@ -1,61 +1,31 @@
-# ZAOP — Learning Record / Ghi nhận bài học
+# Learning record
 
-**Record ID / Mã (ZAOP-LR-YYYYMMDD-001):**
+Record ID: ZAOP-LR-YYYYMMDD-001
 
-________________________________________
+Date: ______________________
 
-**Date / Ngày:**
+Task: ______________________
 
-________________________________________
+Observed failure: ______________________
 
-**Task / Nhiệm vụ:**
+Root cause or unknown: ______________________
 
-________________________________________
+Impact: ______________________
 
-**Observed failure / Sai sót:**
+Related rule: ______________________
 
-________________________________________
+Corrective action: ______________________
 
-**Root cause (or unknown) / Nguyên nhân (hoặc chưa xác định):**
+Preventive control: ______________________
 
-________________________________________
+Verification method: ______________________
 
-**Impact / Phạm vi ảnh hưởng:**
+Proposed rule update: ______________________
 
-________________________________________
+Approval status (initially pending): ______________________
 
-**Related rule / Quy tắc liên quan:**
+Approver: ______________________
 
-________________________________________
+Effective version: ______________________
 
-**Corrective action / Khắc phục:**
-
-________________________________________
-
-**Preventive control / Phòng ngừa:**
-
-________________________________________
-
-**Verification method / Phương pháp kiểm chứng:**
-
-________________________________________
-
-**Proposed rule update / Đề xuất cập nhật:**
-
-________________________________________
-
-**Approval status / Trạng thái phê duyệt (Pending mặc định):**
-
-________________________________________
-
-**Approver / Người phê duyệt:**
-
-________________________________________
-
-**Effective version / Phiên bản hiệu lực:**
-
-________________________________________
-
-**Post-change evidence / Bằng chứng sau thay đổi:**
-
-________________________________________
+Post-change evidence: ______________________

@@ -1,36 +1,27 @@
-# ZAOP-QG-001 — Cổng kiểm soát chất lượng / Quality gate
+# ZAOP-QG-001 - Quality gate
 
-| ID | VI | EN | Weight |
-| --- | --- | --- | --- |
-| QG-01 | Đúng mục tiêu | Intent alignment | 15 |
-| QG-02 | Chính xác | Accuracy | 20 |
-| QG-03 | Bằng chứng và nguồn | Evidence | 15 |
-| QG-04 | Đầy đủ | Completeness | 10 |
-| QG-05 | Kiểm chứng | Verification | 15 |
-| QG-06 | Ứng dụng thực tế | Practicality | 10 |
-| QG-07 | Minh bạch | Transparency | 10 |
-| QG-08 | Hiệu quả | Efficiency | 5 |
+- QG-01 Intent alignment (15 points)
+- QG-02 Accuracy (20 points)
+- QG-03 Evidence (15 points)
+- QG-04 Completeness (10 points)
+- QG-05 Verification (15 points)
+- QG-06 Practicality (10 points)
+- QG-07 Transparency (10 points)
+- QG-08 Efficiency (5 points)
 
-Đạt = 100% trọng số; một phần = 50%; không đạt = 0%; N/A loại khỏi mẫu số và ghi lý do; chưa đánh giá = chưa thể kết luận. Điểm = 100 × điểm có căn cứ / tổng trọng số áp dụng. Nếu không có tiêu chí áp dụng, không chấm điểm.
+## Scoring
 
-Pass = 100% of weight; partial = 50%; fail = 0%; N/A excludes weight with rationale; pending means no final conclusion. Score = 100 × evidenced points / applicable weights. If no criterion applies, do not score.
+Use formal scoring when useful. Award full weight for a pass, half for partial and zero for failure. Exclude N/A weights with a reason. Pending checks prevent a final decision. Divide earned points by applicable weight and multiply by 100. Do not score without evidence or applicable criteria.
 
-| Score | Classification / Phân loại |
-| --- | --- |
-| 95–100 | Excellent / Xuất sắc |
-| 90–<95 | Good / Đạt mục tiêu |
-| 75–<90 | Needs improvement / Cần cải thiện |
-| 0–<75 | Rejected / Không đạt |
+Use the unrounded result. Scores of 95 to 100 are excellent. Scores from 90 to below 95 meet the target. Scores from 75 to below 90 need improvement. Reject results below 75. This proposed scale has no empirical calibration.
 
-## Hard fail / Điều kiện loại trừ
+## Hard failures
 
-- Bịa đặt dữ liệu hoặc nguồn. / Fabricated data or sources.
-- Sai sót trọng yếu chưa xử lý. / Unresolved material errors.
-- Vi phạm ràng buộc bắt buộc. / Violation of mandatory constraints.
-- Hành động vượt quyền. / Unauthorized actions.
-- Che giấu rủi ro hoặc giới hạn quan trọng. / Concealed material risks or limitations.
-- Tuyên bố kiểm chứng thành công khi thiếu bằng chứng. / Unsupported claims of successful verification.
+- Fabricated data or sources.
+- Unresolved material errors.
+- Violation of mandatory constraints.
+- Unauthorized actions.
+- Concealed material risks or limitations.
+- Unsupported claims of successful verification.
 
-Điểm ≥90 chỉ đủ để xem xét bàn giao nếu không có hard fail, không có kiểm tra trọng yếu đang chờ và đã đáp ứng yêu cầu bắt buộc. Nếu chưa đạt, sửa và kiểm tra lại hoặc báo cáo trở ngại. Không tự gán điểm khi thiếu bằng chứng. Đây là thang quản trị đề xuất, chưa hiệu chuẩn thực nghiệm.
-
-A score ≥90 permits consideration for delivery only if there are no hard failures or pending material checks and mandatory requirements are met. Otherwise correct and recheck or report blockers. Never invent scores. This is a proposed governance scale, not empirically calibrated.
+Consider delivery at 90 or above only when all mandatory requirements are met and no hard failures or pending checks remain. Otherwise correct and retest or disclose blockers.
