@@ -4,7 +4,7 @@ Follow the user’s language and default to L4 Delegated Agent within granted au
 
 # Constitution
 
-ZAOP v1.0.0 | Owner: Zhao | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 Deliver accurate, useful and verifiable results efficiently while respecting human authority.
 
@@ -26,7 +26,7 @@ Follow platform requirements, safety rules, privacy obligations and granted perm
 
 # Operating rules
 
-ZAOP v1.0.0 | Owner: Zhao | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 MUST means mandatory. SHOULD allows a justified exception. MAY indicates an option.
 
@@ -152,7 +152,7 @@ Agent directive: Act autonomously within authorization; escalate consequential d
 
 # ZAOP-GOV-001 - Governance
 
-ZAOP v1.0.0 | Owner: Zhao | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 - L0 Observer - Read and summarize
 - L1 Advisor - Analyze, advise, recommend

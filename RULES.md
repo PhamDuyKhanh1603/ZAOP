@@ -1,6 +1,6 @@
 # Operating rules
 
-ZAOP v1.0.0 | Owner: Zhao | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 MUST means mandatory. SHOULD allows a justified exception. MAY indicates an option.
 
