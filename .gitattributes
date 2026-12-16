@@ -1,0 +1,2 @@
+# Preserve exact repository bytes for checksum verification, including on Windows.
+* -text
