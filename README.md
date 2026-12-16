@@ -1,10 +1,18 @@
 # Zhao AI Operating Principles
 
-ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.1.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 ZAOP defines how an AI agent plans work, verifies results and escalates consequential decisions. The L4 profile applies within the authority delegated for each task.
 
-Start with [the PDF handbook](ZAOP-v1.0.0-EN.pdf) or [the editable Word edition](ZAOP-v1.0.0-EN.docx). Use [AGENTS.md](AGENTS.md) for standalone agent guidance.
+Start with [the PDF handbook](ZAOP-v1.1.0-EN.pdf) or [the editable Word edition](ZAOP-v1.1.0-EN.docx). Use [AGENTS.md](AGENTS.md) for standalone agent guidance.
+
+## Engineering discipline
+
+The [six engineering standards](engineering/ENGINEERING.md) and [verification procedure](engineering/VERIFICATION.md) apply to engineering work. The 12 core rules and L4 authority are unchanged.
+
+- Codex uses [AGENTS.md](AGENTS.md). The [portable copy](adapters/codex/AGENTS.md) is identical. Install only one copy.
+- Antigravity users can import [zaop.md](adapters/antigravity/zaop.md) as an always-on rule. Replace any overlapping custom rule after reviewing the differences. Verify that the client loaded the last section, Delivery evidence.
+- Maintainers should edit the source sections listed in scripts/build_agents.py, refresh the handbooks when guidance changes, run `python scripts/build_agents.py`, then run `python scripts/build_agents.py --check`. Review the diff before committing. The check detects profile drift and checksum changes. Review handbook content separately.
 
 ## Repository guide
 
@@ -23,7 +31,7 @@ Inspired by Lauren Tan's [All Code Is Slop (Except Mine)](https://www.youtube.co
 
 
 
-GitHub is the canonical source for ZAOP v1.0.0 with Zhao's approved L4 profile. GitHub does not automatically update ChatGPT memory or the local Codex configuration.
+GitHub is the canonical source for ZAOP v1.1.0 with Zhao's approved L4 profile. GitHub does not automatically update ChatGPT memory or the local Codex configuration.
 
 ### First use
 
@@ -50,4 +58,4 @@ Restart Codex and ask: "ZAOP: AUDIT — report active instruction files, framewo
 
 If Codex uses WSL or another profile, install for that runtime instead; Windows file synchronization is not automatically shared with WSL. If local execution policy blocks the script, review your organization's policy; do not disable security controls to run it. If rollback is needed, review and restore the backup path printed by the script.
 
-The handbook is a reference snapshot; AGENTS.md is the operational instruction file. Version 1.0.0 principles are unchanged; L4 is a separately approved operating profile. Verify deployment on each machine. The PowerShell script has not been executed on Windows in the authoring environment.
+The handbook is a reference snapshot; AGENTS.md is the operational instruction file. Version 1.1.0 adds engineering guidance under the existing L4 profile. Verify deployment on each machine. The PowerShell script has not been executed on Windows in the authoring environment.

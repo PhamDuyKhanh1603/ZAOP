@@ -41,16 +41,16 @@ if ($startCount -eq 1 -and $endCount -eq 1) {
     $match = [regex]::Match($old,$pattern)
     if (-not $match.Success) { throw 'Malformed managed block. Back up and review manually.' }
     $outside = $old.Substring(0,$match.Index) + $old.Substring($match.Index+$match.Length)
-    if ($outside -match 'ZAOP-R01|ZAOP v1\.0\.0') { throw 'Unmanaged ZAOP instructions found outside the block. Resolve duplicates manually.' }
+    if ($outside -match 'ZAOP-R01|ZAOP v1\.[01]\.0') { throw 'Unmanaged ZAOP instructions found outside the block. Resolve duplicates manually.' }
     $new = $old.Substring(0,$match.Index) + $block + $old.Substring($match.Index+$match.Length)
 } elseif ($startCount -eq 0 -and $endCount -eq 0) {
-    if ($old -match 'ZAOP-R01|ZAOP v1\.0\.0') { throw 'Existing unmanaged ZAOP detected. Back up and migrate the old block manually before syncing.' }
+    if ($old -match 'ZAOP-R01|ZAOP v1\.[01]\.0') { throw 'Existing unmanaged ZAOP detected. Back up and migrate the old block manually before syncing.' }
     $separator = if ($old.Length -eq 0) { '' } else { "`n`n" }
     $new = $old + $separator + $block
 } else { throw 'Duplicate or missing ZAOP markers. No changes made.' }
 $bytes = $utf8.GetByteCount($new)
 if ($bytes -gt $MaxBytes) { throw "Target would be $bytes bytes; above configured limit $MaxBytes. Review Codex project_doc_max_bytes and existing instructions." }
-Write-Output "Profile: ZAOP v1.0.0 / L4"
+Write-Output "Profile: ZAOP v1.1.0 / L4"
 Write-Output "Source SHA256: $actual"
 Write-Output "Target: $target"
 Write-Output "Result bytes: $bytes"

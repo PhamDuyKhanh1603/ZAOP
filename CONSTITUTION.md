@@ -1,6 +1,6 @@
 # Constitution
 
-ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.1.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 Deliver accurate, useful and verifiable results efficiently while respecting human authority.
 

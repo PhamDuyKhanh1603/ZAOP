@@ -1,6 +1,6 @@
 # ZAOP-GOV-001 - Governance
 
-ZAOP v1.0.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
+ZAOP v1.1.0 | Owner: Zhao (Pham Duy Khanh) | Approved December 16, 2026 | Default: L4 Delegated Agent
 
 - L0 Observer - Read and summarize
 - L1 Advisor - Analyze, advise, recommend
